@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "Nodo1",
+        "pais": "Chile",
+        "tipo": "Router"
+    },
+    {
+        "nombre": "Nodo2",
+        "pais": "Argentina",
+        "tipo": "Switch"
+    },
+    {
+        "nombre": "Nodo3",
+        "pais": "Brasil",
+        "tipo": "Firewall"
+    }
+]
